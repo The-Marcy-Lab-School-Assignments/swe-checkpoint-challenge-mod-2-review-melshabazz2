@@ -15,12 +15,13 @@ For example, a `Notification` and an `EmailNotification` have an inheritance rel
 
 ### Response 1
 
-1. Your response...
-2. Your response...
-3. Your response...
-4. Your response...
-5. Your response...
-6. Your response...
+1. A `House` class and a `Room` class have a composition relationship because has many rooms.
+2.  A `Bicycle` class and a `Vehicle` class have an inheritance relationship because a bike is a type of vehicle.
+3.  A `School` class and a `Teacher` class have a composition relationship because a school has many teachers.
+4. A `Penguin` class and a `Bird` class have an inheritance relationship because a penguine is a type of bird.
+5. A `Order` class and an `OrderItem` class have a composition relationship because an order can have many order items.
+6. A `CheckingAccount` class and a `BankAccount` class have an inheritance relationship because a checking account is a type of bank account.
+
 
 ---
 
@@ -34,9 +35,12 @@ b) In the `Library` class from Problem 2, the `books` and `checkedOut` arrays ar
 
 ### Response 2
 
-a) Your response...
+a) The purpose of making a property private is for encapsulation, encapsulation is a principle of OOP that bundles data and the methods that operate on it while blocking external access.
 
-b) Your response...
+b) 
+-  The `name` of a library is public because its meant to be seen and used by anyone, changing the name doesnt effect how a library works.
+- `books` and `checkedOut` are private because they are like the librarys source of truth. To maintain data integrity, only the methods in the class should be able to modify them. 
+- What could go wrong if `books` and `checkedOut` were public is data corruption and inconsistent records. A visitor could delete books from the librarys records causing the library to believe the book has been removed completely. Also it would allow visitors to modify what books they checked out or the amount that was checked out.
 
 ---
 
